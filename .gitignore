@@ -1,0 +1,10 @@
+dist/
+bin/
+obj/
+.vs/
+*.exe
+*.apk
+*.idsig
+*.keystore
+*.jks
+*.snp

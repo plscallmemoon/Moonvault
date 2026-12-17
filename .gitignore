@@ -4,6 +4,8 @@ obj/
 .vs/
 *.exe
 *.apk
+!download/Moonvault.exe
+!download/Moonvault.apk
 *.idsig
 *.keystore
 *.jks

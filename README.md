@@ -76,8 +76,8 @@ Moonvault is a private notes app for Windows and Android. Your notes are encrypt
 
 ### Installation
 
-* **PC:** start `Moonvault.exe` (Windows 10 or 11). It is not signed, so Windows shows a warning. Click "More info" and then "Run anyway".
-* **Phone:** copy `Moonvault.apk` to your phone, open it and allow the installation (Android 6 or newer).
+* **PC:** start [`Moonvault.exe`](download/Moonvault.exe) (Windows 10 or 11). It is not signed, so Windows shows a warning. Click "More info" and then "Run anyway".
+* **Phone:** copy [`Moonvault.apk`](download/Moonvault.apk) to your phone, open it and allow the installation (Android 6 or newer).
 * Set the **same password** on both devices and write down the recovery code. Each device has its own code.
 * The app itself is currently only available in German.
 
@@ -156,8 +156,8 @@ Moonvault ist eine private Notiz App für Windows und Android. Deine Notizen wer
 
 ### Installation
 
-* **PC:** `Moonvault.exe` starten (Windows 10 oder 11). Sie ist nicht signiert, deshalb warnt Windows. Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
-* **Handy:** `Moonvault.apk` aufs Handy kopieren, öffnen und die Installation erlauben (Android 6 oder neuer).
+* **PC:** [`Moonvault.exe`](download/Moonvault.exe) starten (Windows 10 oder 11). Sie ist nicht signiert, deshalb warnt Windows. Klick auf „Weitere Informationen“ und dann auf „Trotzdem ausführen“.
+* **Handy:** [`Moonvault.apk`](download/Moonvault.apk) aufs Handy kopieren, öffnen und die Installation erlauben (Android 6 oder neuer).
 * Auf beiden Geräten **dasselbe Passwort** festlegen und den Wiederherstellungscode aufschreiben. Jedes Gerät hat einen eigenen.
 * Die App selbst gibt es zurzeit nur auf Deutsch.
 
@@ -236,8 +236,8 @@ Moonvault es una app de notas privada para Windows y Android. Tus notas se cifra
 
 ### Instalación
 
-* **PC:** abre `Moonvault.exe` (Windows 10 u 11). No está firmado, por eso Windows avisa. Haz clic en "Más información" y luego en "Ejecutar de todas formas".
-* **Móvil:** copia `Moonvault.apk` al móvil, ábrelo y permite la instalación (Android 6 o superior).
+* **PC:** abre [`Moonvault.exe`](download/Moonvault.exe) (Windows 10 u 11). No está firmado, por eso Windows avisa. Haz clic en "Más información" y luego en "Ejecutar de todas formas".
+* **Móvil:** copia [`Moonvault.apk`](download/Moonvault.apk) al móvil, ábrelo y permite la instalación (Android 6 o superior).
 * Usa la **misma contraseña** en ambos dispositivos y apunta el código de recuperación. Cada dispositivo tiene el suyo.
 * La app solo está disponible en alemán por ahora.
 
@@ -316,8 +316,8 @@ Moonvault est une application de notes privée pour Windows et Android. Tes note
 
 ### Installation
 
-* **PC :** lance `Moonvault.exe` (Windows 10 ou 11). Il n’est pas signé, Windows affiche donc un avertissement. Clique sur « Informations complémentaires » puis « Exécuter quand même ».
-* **Téléphone :** copie `Moonvault.apk` sur le téléphone, ouvre-le et autorise l’installation (Android 6 ou plus récent).
+* **PC :** lance [`Moonvault.exe`](download/Moonvault.exe) (Windows 10 ou 11). Il n’est pas signé, Windows affiche donc un avertissement. Clique sur « Informations complémentaires » puis « Exécuter quand même ».
+* **Téléphone :** copie [`Moonvault.apk`](download/Moonvault.apk) sur le téléphone, ouvre-le et autorise l’installation (Android 6 ou plus récent).
 * Choisis le **même mot de passe** sur les deux appareils et note le code de récupération. Chaque appareil a le sien.
 * L’application n’existe pour l’instant qu’en allemand.
 
@@ -396,8 +396,8 @@ Moonvault 是一款适用于 Windows 和 Android 的私密笔记应用。笔记�
 
 ### 安装
 
-* **电脑：** 启动 `Moonvault.exe`（Windows 10 或 11）。文件未签名，Windows 会警告。点击“更多信息”，再点击“仍要运行”。
-* **手机：** 将 `Moonvault.apk` 复制到手机，打开并允许安装（Android 6 或更高版本）。
+* **电脑：** 启动 [`Moonvault.exe`](download/Moonvault.exe)（Windows 10 或 11）。文件未签名，Windows 会警告。点击“更多信息”，再点击“仍要运行”。
+* **手机：** 将 [`Moonvault.apk`](download/Moonvault.apk) 复制到手机，打开并允许安装（Android 6 或更高版本）。
 * 两台设备设置**相同的密码**，并记下恢复代码。每台设备的代码不同。
 * 应用界面目前只有德语。
 
@@ -476,8 +476,8 @@ Moonvault は Windows と Android 用のプライベートなメモアプリで�
 
 ### インストール
 
-* **PC：** `Moonvault.exe` を起動（Windows 10 または 11）。署名がないため警告が出ます。「詳細情報」から「実行」を選んでください。
-* **スマホ：** `Moonvault.apk` をコピーして開き、インストールを許可（Android 6 以降）。
+* **PC：** [`Moonvault.exe`](download/Moonvault.exe) を起動（Windows 10 または 11）。署名がないため警告が出ます。「詳細情報」から「実行」を選んでください。
+* **スマホ：** [`Moonvault.apk`](download/Moonvault.apk) をコピーして開き、インストールを許可（Android 6 以降）。
 * 両方の端末で**同じパスワード**を設定し、復元コードを控えてください。コードは端末ごとに異なります。
 * アプリの表示は現在ドイツ語のみです。
 
